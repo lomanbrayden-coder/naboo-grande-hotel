@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naboo Grande Hotel | Book a Room</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+<header>
+    <h1>NABOO <span>GRANDE</span> HOTEL</h1>
+    <p>Your comfort is our priority.</p>
+</header>
+ 
+<div class="hero">
+    <div>
+        <h2>Welcome to Naboo Grande Hotel</h2>
+        <p>Relax, unwind, and enjoy your perfect getaway.</p>
+    </div>
+</div>
+ 
+<main>
+    <section>
+        <h2>Hotel Room Reservation</h2>
+ 
+        <p class="instruction">
+            Welcome! Please complete the form below to reserve
+            your hotel room. Enter your correct information and
+            preferred dates to complete your booking request.
+        </p>
+ 
+        <form id="bookingForm" novalidate>
+ 
+            <div class="form-group">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname"
+                    placeholder="Enter your full name" required>
+            </div>
+ 
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                    placeholder="Enter your email address" required>
+            </div>
+ 
+            <div class="form-group">
+                <label for="phone">Contact Number</label>
+                <input type="tel" id="phone"
+                    placeholder="Enter your phone number" required>
+            </div>
+ 
+            <div class="form-group">
+                <label for="room">Choose Room Type</label>
+                <select id="room" required>
+                    <option value="">Select a room</option>
+                    <option value="Standard Room">Standard Room</option>
+                    <option value="Deluxe Room">Deluxe Room</option>
+                    <option value="Family Room">Family Room</option>
+                    <option value="Luxury Suite">Luxury Suite</option>
+                </select>
+            </div>
+ 
+            <div class="form-group">
+                <label for="guests">Number of Guests</label>
+                <p class="note">Note: Only a maximum of 8 guests per room is allowed</p>
+                <input type="number" id="guests"
+                    min="1" max="8"
+                    placeholder="Enter number of guests" required>
+            </div>
+ 
+            <div class="form-group">
+                <label for="checkin">Check-in Date</label>
+                <input type="date" id="checkin" required>
+            </div>
+ 
+            <div class="form-group">
+                <label for="checkout">Check-out Date</label>
+                <input type="date" id="checkout" required>
+            </div>
+ 
+            <button type="submit">Reserve My Room</button>
+ 
+        </form>
+ 
+        <div id="message" role="status" aria-live="polite"></div>
+    </section>
+</main>
+ 
+<footer>
+    <p>&copy; 2026 Naboo Grande Hotel. All Rights Reserved.</p>
+    <p>Thank you for choosing Naboo Grande Hotel!</p>
+</footer>
+ 
+<script src="script.js"></script>
+</body>
+</html>
+
+ 
+ 
